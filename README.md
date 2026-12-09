@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 VLSI Learning
 
 
