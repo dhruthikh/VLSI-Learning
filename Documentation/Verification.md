@@ -1,4 +1,5 @@
-\# Verification Design in VLSI
+ feature-verification
+Verification Design in VLSI
 
 
 
@@ -10,11 +11,28 @@ Verification Design checks whether a VLSI circuit works correctly according to i
 
 &#x20;Important Concepts
 
-\- Testbench
+- Testbench
 
-\- SystemVerilog
+- SystemVerilog
 
-\- UVM (Universal Verification Methodology)
+- UVM (Universal Verification Methodology)
+
+# Functional Verification
+
+# Introduction
+
+Functional Verification checks whether a digital circuit works according to its design specifications.
+
+
+
+&#x20;Topics
+
+- Testbenches
+
+- SystemVerilog
+
+- UVM
+ main
 
 \- Simulation
 
@@ -24,6 +42,7 @@ Verification Design checks whether a VLSI circuit works correctly according to i
 
 &#x20;Applications
 
+feature-verification
 \- Processor verification
 
 \- Memory testing
@@ -43,4 +62,13 @@ Verification Design checks whether a VLSI circuit works correctly according to i
 \- Reduces manufacturing risks.
 
 \- Ensures correct functionality.
+
+\- Chip Testing
+
+\- Design Validation
+
+\- Error Detection
+
+
+main
 
