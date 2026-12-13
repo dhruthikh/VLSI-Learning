@@ -4,7 +4,7 @@ VLSI Learning
 About Me
 I am an Electronics and Communication Engineering student.
 Learning Goals
- Learn VLSI Design.
+ Learn Advanced VLSI Design.
  Understand Semiconductor Technology.
  Learn Digital Electronics.
  Explore Verilog HDL.
