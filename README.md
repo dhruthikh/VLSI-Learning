@@ -47,4 +47,8 @@ Repository Structure
 - GitHub
 - Verilog HDL
 - SystemVerilog
+ feature-conflict-demo-2
 Conflict Demo: Practising Git Merge Conflicts.
+
+Conflict Demo: Learning Git Branch Management.
+ main
