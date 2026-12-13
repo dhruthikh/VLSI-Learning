@@ -47,3 +47,4 @@ Repository Structure
 - GitHub
 - Verilog HDL
 - SystemVerilog
+Conflict Demo: Practising Git Merge Conflicts.
